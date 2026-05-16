@@ -1,0 +1,4 @@
+scenario,macro_GDP_growth_shock,macro_unemployment_shock,macro_interest_rate_shock,macro_inflation_shock,asset_volatility_multiplier,revenue_growth_shock,EBITDA_margin_shock,interest_coverage_multiplier
+Base Case,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+Mild Recession,-0.025,0.02,0.01,0.01,1.2,-0.035,-0.02,0.84
+Severe Recession,-0.055,0.055,0.03,0.024,1.55,-0.075,-0.055,0.58

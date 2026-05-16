@@ -1,0 +1,43 @@
+rank,feature,importance
+1,leverage_ratio,0.15933249982492925
+2,sp_rating_CCC,0.14720374160596061
+3,sp_rating_B,0.08919393524182269
+4,asset_volatility,0.08480913600390583
+5,interest_coverage_ratio,0.0785926979372674
+6,prior_default_flag,0.045421983372078686
+7,macro_inflation,0.04200362012520005
+8,market_cap,0.03750005546927577
+9,macro_interest_rate,0.035739202521533654
+10,current_ratio,0.02834416319540888
+11,revenue_growth,0.026608294107160736
+12,debt_to_equity,0.025200570724402845
+13,EBITDA_growth,0.02501979955426259
+14,operating_cash_flow_ratio,0.024726068847842668
+15,cash_ratio,0.021124234939718798
+16,macro_unemployment,0.019344105094053758
+17,macro_GDP_growth,0.019058479013982377
+18,years_since_founding,0.017656884067351778
+19,revenue,0.017502442881118508
+20,total_debt,0.01718627609822116
+21,sp_rating_BB,0.015178934817882564
+22,EBITDA_margin,0.013136959242827078
+23,region_North America,0.0028605447848233196
+24,sector_Telecommunications,0.002590750363417974
+25,sector_Consumer Discretionary,0.001397068814988643
+26,region_Europe,0.0006710087134994394
+27,sector_Utilities,0.0006190067582758683
+28,sector_Consumer Staples,0.0004793848984227868
+29,sector_Healthcare,0.0003968251719909344
+30,region_Latin America,0.0003100105099969743
+31,region_Middle East & Africa,0.00030693743831246674
+32,sector_Energy,0.0002323954350373935
+33,sector_Real Estate,0.0001773466308174224
+34,sp_rating_BBB,7.463579420916297e-05
+35,sector_Technology,0.0
+36,sector_Materials,0.0
+37,sp_rating_A,0.0
+38,sp_rating_AA,0.0
+39,sp_rating_AAA,0.0
+40,sector_Industrials,0.0
+41,sector_Financials,0.0
+42,region_Asia Pacific,0.0
